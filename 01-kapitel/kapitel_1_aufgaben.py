@@ -16,7 +16,7 @@ print(f"{Sekunden_rest} ")
 #3
 def main() -> None:
     preis: float = 2.50 #IndentationError: expected an indented block after function definition on line 27
-    anzahl: int = 4
+    anzahl: int = 4 #IndentationError: expected an indented block after function definition on line 27
     print(f"Gesamt: {preis} * {anzahl} Euro")
     print("Anzahl: " )
     print(f"{preis}")
@@ -24,12 +24,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-    def main() -> None:
-    anzahl: int = 4
-    print(f"Gesamt: {preis * anzahl} Euro)
-    print("Anzahl: " + anzahl)
-    print(Preis)
-
-
-if __name__ == "__main__":
-    main()
+  
