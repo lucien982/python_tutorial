@@ -1,0 +1,21 @@
+def main() -> None:
+
+
+ Zahl_1: str = input("was ist deine erste Zahl")  
+ Zahl_2: str = input("was ist deine zweite Zahl")  
+ zahl_1: int = int(Zahl_1) 
+ zahl_2: int = int(Zahl_2)
+ Addirt : int = zahl_1 + zahl_2  
+ Dividirt: int = zahl_1 // zahl_2
+ Multipliziert:int = zahl_1*zahl_2
+ subtrahiert: int= zahl_1-zahl_2
+
+ print(f"Das ist das ergebniss der Addition {Addirt}")
+ print(f"Das ist das ergebniss der subtrahtion {subtrahiert}")
+ print(f"Das ist das ergebniss der Multiplikation {Multipliziert}")
+ print(f"Das ist das ergebniss der Dividirung {Dividirt}")
+     
+if __name__ == "__main__":
+    main()
+
+    main()
